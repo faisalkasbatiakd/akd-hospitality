@@ -79,24 +79,24 @@ export const latestAgm = {
 /** Corporate Briefing Session on the FY2025 results. */
 export const latestBriefing = {
   label: "Latest Corporate Briefing Session",
-  heading: "Corporate briefing on FY2025 results",
-  intimationDate: "21 November 2025",
-  sessionDate: "Wednesday, 26 November 2025",
-  sessionTime: "3:30 p.m.",
+  heading: "Corporate briefing on FY2026 results",
+  intimationDate: "24 November 2026",
+  sessionDate: "Friday, 27 November 2026",
+  sessionTime: "4:15 p.m.",
   venue: [
     "Office No. 514, 5th Floor,",
     "Continental Trade Centre, Block 8,",
     "Clifton, Karachi",
   ],
   audience: "Shareholders, investors and analysts",
-  presentationFiled: "Presentation filed with the Pakistan Stock Exchange on 25 November 2025",
-  source: "Corporate Briefing Session filing, 21 November 2025, pp. 1-2",
+  presentationFiled: "Presentation filed with the Pakistan Stock Exchange on 25 November 2026",
+  source: "Corporate Briefing Session filing, 24 November 2026",
   /** Figures the Company itself put on the record in the briefing deck. */
   disclosed: [
-    { label: "Profit before levy and tax", value: "Rs 1,394,494", prior: "FY2024: Rs 9,291,386" },
-    { label: "Profit after levy and tax", value: "Rs 1,266,304", prior: "FY2024: Rs 8,360,910" },
-    { label: "Total comprehensive income", value: "Rs 13,730,304", prior: "FY2024: Rs 12,198,910" },
-    { label: "Earnings per share", value: "Rs 0.51", prior: "FY2024: Rs 3.33" },
+    { label: "Profit before levy and tax", value: "Rs 2,461,689", prior: "FY2025: Rs 1,394,,494" },
+    { label: "Profit after levy and tax", value: "Rs 1,680,696", prior: "FY2025: Rs 1,266,304" },
+    { label: "Total comprehensive income", value: "Rs 18,411,653", prior: "FY2025: Rs 13,730,304" },
+    { label: "Earnings per share", value: "Rs 0.67", prior: "FY2025: Rs 0.51" },
   ],
   disclosedSource: "Corporate Briefing Session presentation, slides 14 and 16",
   /** Strategy, verbatim from slide 20. */
